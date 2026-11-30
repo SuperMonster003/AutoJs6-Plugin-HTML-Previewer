@@ -177,6 +177,12 @@ Las capacidades previstas y su estado se registran como lista marcable en ROADMA
 
 ******
 
+#### v1.1.9
+
+_2026/12/01_
+
+- `Corrección` Cuando la apariencia del complemento no coincidía con la del sistema (por ejemplo, un sistema claro con el complemento siguiendo un AutoJs6 oscuro), la pantalla de inicio de un arranque en frío se mostraba primero con el modo del sistema y luego saltaba a la apariencia del complemento. Ahora el complemento comunica su apariencia al sistema, así que en Android 12 y posteriores, desde el segundo inicio después de instalarlo, la pantalla de inicio la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v1.1.8
 
 _2026/11/20_
@@ -191,12 +197,6 @@ _2026/11/20_
 _2026/11/18_
 
 - `Mejora` Icono del plugin rediseñado como una figura de un solo color sobre fondo transparente, bien visible en los temas claro y oscuro
-
-#### v1.1.6
-
-_2026/11/08_
-
-- `Mejora` En la interfaz en inglés, la acción del menú de archivos se llama ahora "Preview HTML" en lugar de repetir el nombre del menú de primer nivel "HTML Previewer"
 
 ##### Para consultar más historial de versiones
 

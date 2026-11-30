@@ -177,6 +177,12 @@ Les capacités prévues et leur avancement sont suivis sous forme de liste cocha
 
 ******
 
+#### v1.1.9
+
+_2026/12/01_
+
+- `Correctif` Lorsque l'apparence du plugin diffère de celle du système (par exemple un système clair et le plugin qui suit un AutoJs6 sombre), l'écran de démarrage d'un démarrage à froid s'affichait d'abord dans le mode du système, puis basculait vers l'apparence du plugin. Le plugin indique désormais son apparence au système, si bien que sur Android 12 et versions ultérieures, à partir du deuxième lancement après l'installation, l'écran de démarrage l'utilise d'emblée (sur Android 11 et versions antérieures, l'écran de démarrage suit toujours le système)
+
 #### v1.1.8
 
 _2026/11/20_
@@ -191,12 +197,6 @@ _2026/11/20_
 _2026/11/18_
 
 - `Amélioration` Icône du plugin redessinée en un motif monochrome sur fond transparent, bien lisible avec les thèmes clair et sombre
-
-#### v1.1.6
-
-_2026/11/08_
-
-- `Amélioration` Dans l'interface en anglais, l'action du menu de fichier s'appelle désormais "Preview HTML" au lieu de reprendre le nom du menu de premier niveau "HTML Previewer"
 
 ##### Pour plus d'historique des versions
 
