@@ -116,7 +116,7 @@ Local resources are read from the authorized directory, or from the selected MHT
 
 #### Can I edit HTML files or view a whole website project?
 
-The current version is scoped to single-file read-only viewing: there is no editing capability and no directory browsing. Resources next to ordinary HTML are read on demand, while MHTML resources stay inside the selected archive; the plugin only ever holds the temporary read permission granted by the host. See [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md) for what is planned.
+The current version is scoped to single-file read-only viewing: there is no editing capability and no directory browsing. Resources next to ordinary HTML are read on demand, while MHTML resources stay inside the selected archive; the plugin only ever holds the temporary read permission granted by the host.
 
 ******
 
@@ -167,7 +167,7 @@ Explorer Action v2 supports both the primary previewer button and the overflow m
 
 ******
 
-Planned capabilities and their completion status are tracked as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria and covering in-page search, adjustable text size, broader encoding support, a switch for web images, and more. Unchecked items describe plans rather than shipped capabilities. Feedback via Issues is welcome.
+Planned capabilities and their completion status are tracked as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria and covering in-page search, adjustable text size, broader encoding support, a switch for web images, and more. Unchecked items describe plans rather than shipped capabilities.
 
 - [View ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md)
 

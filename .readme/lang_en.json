@@ -55,7 +55,7 @@
     },
     {
       "q": "Can I edit HTML files or view a whole website project?",
-      "a": "The current version is scoped to single-file read-only viewing: there is no editing capability and no directory browsing. Resources next to ordinary HTML are read on demand, while MHTML resources stay inside the selected archive; the plugin only ever holds the temporary read permission granted by the host. See [ROADMAP.md]({{ repo_url }}/blob/master/ROADMAP.md) for what is planned."
+      "a": "The current version is scoped to single-file read-only viewing: there is no editing capability and no directory browsing. Resources next to ordinary HTML are read on demand, while MHTML resources stay inside the selected archive; the plugin only ever holds the temporary read permission granted by the host."
     }
   ],
   "h3_security": "Permissions and Security",
@@ -75,7 +75,7 @@
   "p_plugin_scope": "Explorer Action v2 supports both the primary previewer button and the overflow menu for a single file, using temporary read grants for the document and its parent directory. AutoJs6 build 5269 or later is required.",
   "text_link_protocol_compatibility": "View the Explorer Action compatibility matrix",
   "h3_roadmap": "Roadmap",
-  "p_roadmap": "Planned capabilities and their completion status are tracked as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria and covering in-page search, adjustable text size, broader encoding support, a switch for web images, and more. Unchecked items describe plans rather than shipped capabilities. Feedback via Issues is welcome.",
+  "p_roadmap": "Planned capabilities and their completion status are tracked as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria and covering in-page search, adjustable text size, broader encoding support, a switch for web images, and more. Unchecked items describe plans rather than shipped capabilities.",
   "text_link_roadmap": "View ROADMAP.md",
   "h3_release_history": "Release History",
   "h5_for_more_release_history": "For more release history",

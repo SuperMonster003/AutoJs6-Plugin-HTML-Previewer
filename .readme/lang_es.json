@@ -55,7 +55,7 @@
     },
     {
       "q": "¿Puedo editar archivos HTML o previsualizar un sitio web completo?",
-      "a": "La versión actual se limita a la vista previa de solo lectura de un único archivo: no hay edición ni exploración de directorios. Los recursos junto al archivo se leen bajo demanda, y el complemento solo posee el permiso temporal de lectura concedido por el anfitrión. Consulte [ROADMAP.md]({{ repo_url }}/blob/master/ROADMAP.md) para conocer lo previsto."
+      "a": "La versión actual se limita a la vista previa de solo lectura de un único archivo: no hay edición ni exploración de directorios. Los recursos junto al archivo se leen bajo demanda, y el complemento solo posee el permiso temporal de lectura concedido por el anfitrión."
     }
   ],
   "h3_security": "Permisos y seguridad",
@@ -75,7 +75,7 @@
   "p_plugin_scope": "Explorer Action v2 admite el botón principal y el menú contextual para un archivo, con permisos temporales de lectura del documento y su carpeta. Se requiere AutoJs6 build 5269 o posterior.",
   "text_link_protocol_compatibility": "Ver la matriz de compatibilidad de Explorer Action",
   "h3_roadmap": "Hoja de ruta",
-  "p_roadmap": "Las capacidades previstas y su estado se registran como lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarca la búsqueda en la página, el ajuste del tamaño del texto, la compatibilidad con más codificaciones, un interruptor para imágenes web, entre otros. Los elementos sin marcar describen planes, no capacidades ya publicadas. Los comentarios mediante Issues son bienvenidos.",
+  "p_roadmap": "Las capacidades previstas y su estado se registran como lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarca la búsqueda en la página, el ajuste del tamaño del texto, la compatibilidad con más codificaciones, un interruptor para imágenes web, entre otros. Los elementos sin marcar describen planes, no capacidades ya publicadas.",
   "text_link_roadmap": "Ver ROADMAP.md",
   "h3_release_history": "Historial de versiones",
   "h5_for_more_release_history": "Para consultar más historial de versiones",

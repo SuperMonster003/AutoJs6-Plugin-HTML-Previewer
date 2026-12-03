@@ -55,7 +55,7 @@
     },
     {
       "q": "Puis-je modifier des fichiers HTML ou prévisualiser un site web complet?",
-      "a": "La version actuelle se limite à l'aperçu en lecture seule d'un seul fichier: pas d'édition ni de parcours de dossiers. Les ressources voisines du fichier sont lues à la demande, et le plugin ne détient jamais que l'autorisation de lecture temporaire accordée par l'hôte. Consultez [ROADMAP.md]({{ repo_url }}/blob/master/ROADMAP.md) pour les évolutions prévues."
+      "a": "La version actuelle se limite à l'aperçu en lecture seule d'un seul fichier: pas d'édition ni de parcours de dossiers. Les ressources voisines du fichier sont lues à la demande, et le plugin ne détient jamais que l'autorisation de lecture temporaire accordée par l'hôte."
     }
   ],
   "h3_security": "Autorisations et sécurité",
@@ -75,7 +75,7 @@
   "p_plugin_scope": "Explorer Action v2 prend en charge le bouton principal et le menu contextuel pour un fichier, avec une autorisation temporaire de lecture du document et de son dossier parent. AutoJs6 build 5269 ou ultérieur est requis.",
   "text_link_protocol_compatibility": "Voir la matrice de compatibilité Explorer Action",
   "h3_roadmap": "Feuille de route",
-  "p_roadmap": "Les capacités prévues et leur avancement sont suivis sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la recherche dans la page, le réglage de la taille du texte, la prise en charge d'encodages supplémentaires, un interrupteur pour les images web, et plus encore. Les cases non cochées décrivent des projets, pas des capacités déjà livrées. Vos retours via Issues sont les bienvenus.",
+  "p_roadmap": "Les capacités prévues et leur avancement sont suivis sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la recherche dans la page, le réglage de la taille du texte, la prise en charge d'encodages supplémentaires, un interrupteur pour les images web, et plus encore. Les cases non cochées décrivent des projets, pas des capacités déjà livrées.",
   "text_link_roadmap": "Voir ROADMAP.md",
   "h3_release_history": "Historique des versions",
   "h5_for_more_release_history": "Pour plus d'historique des versions",

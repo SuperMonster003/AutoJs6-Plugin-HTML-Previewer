@@ -116,7 +116,7 @@ Les ressources locales proviennent du dossier autorisé ou de l’archive MHTML 
 
 #### Puis-je modifier des fichiers HTML ou prévisualiser un site web complet?
 
-La version actuelle se limite à l'aperçu en lecture seule d'un seul fichier: pas d'édition ni de parcours de dossiers. Les ressources voisines du fichier sont lues à la demande, et le plugin ne détient jamais que l'autorisation de lecture temporaire accordée par l'hôte. Consultez [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md) pour les évolutions prévues.
+La version actuelle se limite à l'aperçu en lecture seule d'un seul fichier: pas d'édition ni de parcours de dossiers. Les ressources voisines du fichier sont lues à la demande, et le plugin ne détient jamais que l'autorisation de lecture temporaire accordée par l'hôte.
 
 ******
 
@@ -167,7 +167,7 @@ Explorer Action v2 prend en charge le bouton principal et le menu contextuel pou
 
 ******
 
-Les capacités prévues et leur avancement sont suivis sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la recherche dans la page, le réglage de la taille du texte, la prise en charge d'encodages supplémentaires, un interrupteur pour les images web, et plus encore. Les cases non cochées décrivent des projets, pas des capacités déjà livrées. Vos retours via Issues sont les bienvenus.
+Les capacités prévues et leur avancement sont suivis sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la recherche dans la page, le réglage de la taille du texte, la prise en charge d'encodages supplémentaires, un interrupteur pour les images web, et plus encore. Les cases non cochées décrivent des projets, pas des capacités déjà livrées.
 
 - [Voir ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md)
 

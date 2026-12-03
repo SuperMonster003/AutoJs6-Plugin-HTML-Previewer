@@ -116,7 +116,7 @@ Los recursos locales proceden de la carpeta autorizada o del archivo MHTML. El m
 
 #### ¿Puedo editar archivos HTML o previsualizar un sitio web completo?
 
-La versión actual se limita a la vista previa de solo lectura de un único archivo: no hay edición ni exploración de directorios. Los recursos junto al archivo se leen bajo demanda, y el complemento solo posee el permiso temporal de lectura concedido por el anfitrión. Consulte [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md) para conocer lo previsto.
+La versión actual se limita a la vista previa de solo lectura de un único archivo: no hay edición ni exploración de directorios. Los recursos junto al archivo se leen bajo demanda, y el complemento solo posee el permiso temporal de lectura concedido por el anfitrión.
 
 ******
 
@@ -167,7 +167,7 @@ Explorer Action v2 admite el botón principal y el menú contextual para un arch
 
 ******
 
-Las capacidades previstas y su estado se registran como lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarca la búsqueda en la página, el ajuste del tamaño del texto, la compatibilidad con más codificaciones, un interruptor para imágenes web, entre otros. Los elementos sin marcar describen planes, no capacidades ya publicadas. Los comentarios mediante Issues son bienvenidos.
+Las capacidades previstas y su estado se registran como lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarca la búsqueda en la página, el ajuste del tamaño del texto, la compatibilidad con más codificaciones, un interruptor para imágenes web, entre otros. Los elementos sin marcar describen planes, no capacidades ya publicadas.
 
 - [Ver ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md)
 

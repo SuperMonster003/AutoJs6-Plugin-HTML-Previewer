@@ -116,7 +116,7 @@ html, htm, shtm, shtml, xht, xhtml, mht, mhtml
 
 #### 能不能編輯 HTML 檔案, 或預覽整個網站項目?
 
-目前版本定位為單一檔案唯讀預覽: 不提供編輯能力, 也不會枚舉目錄. 頁面引用的同目錄資源會被按需讀取, 但外掛程式始終只持有宿主授予的臨時讀取權限. 後續規劃可查看 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md).
+目前版本定位為單一檔案唯讀預覽: 不提供編輯能力, 也不會枚舉目錄. 頁面引用的同目錄資源會被按需讀取, 但外掛程式始終只持有宿主授予的臨時讀取權限.
 
 ******
 
@@ -167,7 +167,7 @@ Explorer Action v2 同時支援單檔案的主預覽按鈕和溢出選單, 透�
 
 ******
 
-外掛程式的能力規劃與完成情況以可勾選的清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋頁內搜尋, 字號調節, 更多編碼支援, 網絡圖片開關等方向. 未勾選的條目表示規劃而非目前版本已支援的能力, 歡迎透過 Issues 參與討論.
+外掛程式的能力規劃與完成情況以可勾選的清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋頁內搜尋, 字號調節, 更多編碼支援, 網絡圖片開關等方向. 未勾選的條目表示規劃而非目前版本已支援的能力.
 
 - [查看 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md)
 

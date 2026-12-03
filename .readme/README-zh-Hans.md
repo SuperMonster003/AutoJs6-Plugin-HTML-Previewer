@@ -116,7 +116,7 @@ html, htm, shtm, shtml, xht, xhtml, mht, mhtml
 
 #### 能不能编辑 HTML 文件, 或预览整个网站项目?
 
-当前版本定位为单文件只读预览: 不提供编辑能力, 也不会枚举目录. 页面引用的同目录资源会被按需读取, 但插件始终只持有宿主授予的临时读取权限. 后续规划可查看 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md).
+当前版本定位为单文件只读预览: 不提供编辑能力, 也不会枚举目录. 页面引用的同目录资源会被按需读取, 但插件始终只持有宿主授予的临时读取权限.
 
 ******
 
@@ -167,7 +167,7 @@ Explorer Action v2 同时支持单文件的主预览按钮和溢出菜单, 通�
 
 ******
 
-插件的能力规划与完成情况以可勾选的清单维护在 ROADMAP.md 中, 按里程碑组织并附验收条件, 涵盖页内查找, 字号调节, 更多编码支持, 网络图片开关等方向. 未勾选的条目表示规划而非当前版本已支持的能力, 欢迎通过 Issues 参与讨论.
+插件的能力规划与完成情况以可勾选的清单维护在 ROADMAP.md 中, 按里程碑组织并附验收条件, 涵盖页内查找, 字号调节, 更多编码支持, 网络图片开关等方向. 未勾选的条目表示规划而非当前版本已支持的能力.
 
 - [查看 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-HTML-Previewer/blob/master/ROADMAP.md)
 
