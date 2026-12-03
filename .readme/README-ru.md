@@ -246,7 +246,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- Документация AutoJs6: https://docs.autojs6.com
+- Документация AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - HTML Living Standard: https://html.spec.whatwg.org
 
 
